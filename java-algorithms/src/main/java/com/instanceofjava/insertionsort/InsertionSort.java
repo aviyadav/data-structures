@@ -1,5 +1,8 @@
 package com.instanceofjava.insertionsort;
 
+import com.instanceofjava.CsvReader;
+import java.io.IOException;
+
 public class InsertionSort {
 
     public static int[] doInsertionSort(int[] array) {
@@ -29,9 +32,9 @@ public class InsertionSort {
         System.out.println();
     }
 
-    public static void main(String a[]) {
+    public static void main(String a[]) throws IOException {
 
-        int[] array = {16, 12, 3, 11, 9, 21, 5, 6};
+        int[] array = a.length > 0 ? CsvReader.readInts(a[0]) : new int[] {16, 12, 3, 11, 9, 21, 5, 6};
 
         System.out.println("Before sorting elements");
         printArray(array);

@@ -1,5 +1,8 @@
 package com.instanceofjava.selectionsort;
 
+import com.instanceofjava.CsvReader;
+import java.io.IOException;
+
 public class SelectionSortInJava {
 
     public static int[] selectionSortArray(int[] array) {
@@ -21,9 +24,9 @@ public class SelectionSortInJava {
         return array;
     }
 
-    public static void main(String a[]) {
+    public static void main(String a[]) throws IOException {
 
-        int[] array = {12, 24, 6, 56, 3, 9, 15, 41};
+        int[] array = a.length > 0 ? CsvReader.readInts(a[0]) : new int[] {12, 24, 6, 56, 3, 9, 15, 41};
 
         System.out.println("Before sorting");
 

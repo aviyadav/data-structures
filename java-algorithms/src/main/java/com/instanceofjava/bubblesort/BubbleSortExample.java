@@ -1,9 +1,12 @@
 package com.instanceofjava.bubblesort;
 
+import com.instanceofjava.CsvReader;
+import java.io.IOException;
+
 public class BubbleSortExample {
 
-    public static void main(String[] args) {
-        int[] array = {4, 2, 5, 6, 9, 1};
+    public static void main(String[] args) throws IOException {
+        int[] array = args.length > 0 ? CsvReader.readInts(args[0]) : new int[] {4, 2, 5, 6, 9, 1};
 
         int n = array.length;
         int k;

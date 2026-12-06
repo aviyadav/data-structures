@@ -1,13 +1,16 @@
 package com.instanceofjava.mergesortalgorithm;
 
+import com.instanceofjava.CsvReader;
+import java.io.IOException;
+
 public class MergeSortAlgorithm {
 
     private int[] resarray;
     private int[] tempMergArray;
     private int length;
 
-    public static void main(String[] args) {
-        int[] inputArr = {6, 42, 2, 32, 15, 8, 23, 4};
+    public static void main(String[] args) throws IOException {
+        int[] inputArr = args.length > 0 ? CsvReader.readInts(args[0]) : new int[] {6, 42, 2, 32, 15, 8, 23, 4};
         System.out.println("Before sorting");
         for (int i : inputArr) {
             System.out.print(i);

@@ -1,5 +1,8 @@
 package com.instanceofjava.quicksort;
 
+import com.instanceofjava.CsvReader;
+import java.io.IOException;
+
 public class QuickSort {
 
     private int array[];
@@ -62,10 +65,10 @@ public class QuickSort {
 
     }
 
-    public static void main(String a[]) {
+    public static void main(String a[]) throws IOException {
 
         QuickSort quicksort = new QuickSort();
-        int[] inputarray = {32, 1, 23, 14, 43, 7, 6, 65};
+        int[] inputarray = a.length > 0 ? CsvReader.readInts(a[0]) : new int[] {32, 1, 23, 14, 43, 7, 6, 65};
 
         System.out.println("Before sorting");
         for (int i : inputarray) {
